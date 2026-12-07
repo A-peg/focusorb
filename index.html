@@ -11,49 +11,115 @@
     <!-- 1. Barre de navigation -->
     <header>
       <a href="#" class="logo">FocusOrb</a>
-      <nav>
-        <a href="#fonctionnalites">Fonctionnalités</a>
-        <a href="#">Tarifs</a>
-        <a href="#">Connexion</a>
+      <nav aria-label="Main">
+        <a href="#features">Fonctionnalités</a>
+        <a href="#pricing">Tarifs</a>
+        <a href="#waitlist">Rejoindre la bêta</a>
       </nav>
     </header>
 
     <main>
       <!-- 2. Section principale (hero) -->
-      <section id="hero">
-        <h1>Moins de notifications, plus de travail qui avance.</h1>
+      <section id="hero" aria-labelledby="hero-title">
+        <h1 id="hero-title">
+          Moins de notifications, plus de travail qui avance.
+        </h1>
         <p>
           FocusOrb remplace les alertes éparses et les listes de tâches
           interminables par des
           <span class="highlight">sessions de travail structurées</span>. Votre
           équipe sait quoi faire, quand le faire, et peut enfin se concentrer.
         </p>
-        <a href="#" class="cta">Commencez gratuitement</a>
+        <a href="#waitlist" class="cta">Commencez gratuitement</a>
       </section>
 
       <!-- 3. Fonctionnalités -->
-      <section id="fonctionnalites">
-        <h2>Fonctionnalités</h2>
-        <ul>
-          <li>
-            <strong>Minuteur de concentration</strong>
+      <section id="features" aria-labelledby="features-title">
+        <h2 id="features-title">Fonctionnalités</h2>
+
+        <article>
+          <h3>Minuteur de concentration</h3>
+          <p>
             Lancez des sessions chronométrées pour travailler sans interruption.
-          </li>
-          <li>
-            <strong>Tableau de bord d'équipe</strong>
+          </p>
+        </article>
+
+        <article>
+          <h3>Tableau de bord d'équipe</h3>
+          <p>
             Voyez en un coup d'œil qui travaille sur quoi, sans réunion de
             suivi.
-          </li>
-          <li>
-            <strong>Rapport hebdomadaire</strong>
+          </p>
+        </article>
+
+        <article>
+          <h3>Rapport hebdomadaire</h3>
+          <p>
             Recevez chaque lundi un résumé clair de l'avancement de l'équipe.
-          </li>
-        </ul>
+          </p>
+        </article>
       </section>
 
-      <!-- 4. Appel à l'action -->
-      <section id="beta">
-        <h2>Rejoignez la bêta</h2>
+      <!-- 4. Témoignages -->
+      <section id="testimonials" aria-labelledby="testimonials-title">
+        <h2 id="testimonials-title">
+          Ce qu'en disent nos premiers utilisateurs
+        </h2>
+
+        <figure>
+          <blockquote>
+            <p>
+              Nos réunions d'équipe hebdomadaires sont passées de 45 à 10
+              minutes une fois que tout le monde a eu un tableau de bord
+              partagé.
+            </p>
+          </blockquote>
+          <figcaption>Zara, fondatrice d'une marketplace climat</figcaption>
+        </figure>
+
+        <figure>
+          <blockquote>
+            <p>
+              Les investisseurs ont cessé de nous demander des points d'étape en
+              plein sprint. Le rapport hebdomadaire s'en charge.
+            </p>
+          </blockquote>
+          <figcaption>Noah, responsable des opérations IA</figcaption>
+        </figure>
+
+        <figure>
+          <blockquote>
+            <p>
+              Au bout de trois mois, notre taux de dépenses a baissé de 40 %.
+              C'est le seul indicateur qui compte pour notre conseil
+              d'administration.
+            </p>
+          </blockquote>
+          <figcaption>Mei, cheffe des opérations</figcaption>
+        </figure>
+      </section>
+
+      <!-- 5. Tarifs -->
+      <section id="pricing" aria-labelledby="pricing-title">
+        <h2 id="pricing-title">Des tarifs simples</h2>
+
+        <dl>
+          <dt>Explorer</dt>
+          <dd>
+            Gratuit pour toujours. Jusqu'à 3 membres d'équipe. Minuteur de
+            session de concentration.
+          </dd>
+          <dt>Collective</dt>
+          <dd>
+            12 $ par utilisateur et par mois. Membres illimités. Tableau de bord
+            partagé et rapports hebdomadaires.
+          </dd>
+        </dl>
+      </section>
+
+      <!-- 6. Appel à l'action -->
+      <section id="waitlist" aria-labelledby="waitlist-title">
+        <h2 id="waitlist-title">Rejoignez la bêta</h2>
         <p>
           Inscrivez-vous dès maintenant pour tester FocusOrb en avant-première
           et nous aider à façonner le produit.
@@ -62,9 +128,13 @@
       </section>
     </main>
 
-    <!-- 5. Pied de page -->
+    <!-- 7. Pied de page -->
     <footer>
-      <p>&copy; 2026 FocusOrb</p>
+      <nav aria-label="Footer">
+        <a href="#features">Fonctionnalités</a>
+        <a href="#pricing">Tarifs</a>
+      </nav>
+      <p><small>&copy; 2026 FocusOrb</small></p>
     </footer>
   </body>
 </html>
