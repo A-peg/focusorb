@@ -16,7 +16,7 @@ body {
 }
 
 h1 {
-  font-size: 2.5rem;
+  font-size: 1.75rem;
   line-height: 1.15;
   margin-bottom: 0.75rem;
 }
@@ -60,9 +60,9 @@ section {
 
 .site-header {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
   padding: 1.25rem 2rem;
   background-color: #ffffff;
   border-bottom: 1px solid #e3e4ef;
@@ -92,7 +92,7 @@ section {
 }
 
 .hero {
-  padding: 2.5rem;
+  padding: 1.5rem;
   background-color: #ffffff;
   border: 1px solid #e3e4ef;
   border-radius: 12px;
@@ -118,7 +118,6 @@ section {
 
 .features {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
   gap: 1rem;
 }
 
@@ -136,18 +135,15 @@ section {
 }
 
 .testimonials {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
   gap: 1rem;
 }
 
 .testimonials h2 {
-  flex-basis: 100%;
   margin-bottom: 0;
 }
 
 .testimonial {
-  flex: 1 1 280px;
   padding: 1.25rem 1.5rem;
   background-color: #ffffff;
   border-left: 4px solid #7c3aed;
@@ -163,14 +159,12 @@ section {
   color: #62657a;
 }
 
-.pricing-list {
-  display: grid;
-  grid-template-columns: max-content 1fr;
-  gap: 0.75rem 1.5rem;
-}
-
 .pricing-list dt {
   font-weight: 700;
+}
+
+.pricing-list dd {
+  margin-bottom: 0.75rem;
 }
 
 .waitlist-form {
@@ -228,4 +222,49 @@ section {
   margin: 0;
   font-size: 0.875rem;
   color: #62657a;
+}
+
+/* Desktop layout, from 768px wide */
+@media (min-width: 768px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  .site-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .hero {
+    padding: 2.5rem;
+  }
+
+  .features {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .testimonials {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .testimonials h2 {
+    flex-basis: 100%;
+  }
+
+  .testimonial {
+    flex: 1 1 280px;
+  }
+
+  .pricing-list {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.75rem 1.5rem;
+  }
+
+  .pricing-list dd {
+    margin-bottom: 0;
+  }
 }
