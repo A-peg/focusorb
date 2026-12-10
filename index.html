@@ -1,127 +1,215 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>FocusOrb</title>
-    <link rel="stylesheet" href="styles/main.css" />
+    <title>Acme Studio - brand & web</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="main.css" />
   </head>
   <body>
-    <header class="site-header">
-      <strong class="brand">FocusOrb</strong>
-      <nav class="site-nav" aria-label="Main">
-        <a href="#features">Features</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#waitlist">Join the beta</a>
+    <header
+      class="flex flex-col gap-4 border-b border-slate-200 bg-white px-8 py-5 md:flex-row md:items-center md:justify-between"
+    >
+      <strong class="text-xl font-bold text-slate-900">Acme Studio</strong>
+      <nav class="flex flex-col gap-2 md:flex-row md:gap-6" aria-label="Main">
+        <a
+          class="font-semibold text-slate-900 hover:text-violet-600"
+          href="#work"
+          >Work</a
+        >
+        <a
+          class="font-semibold text-slate-900 hover:text-violet-600"
+          href="#services"
+          >Services</a
+        >
+        <a
+          class="font-semibold text-slate-900 hover:text-violet-600"
+          href="#pricing"
+          >Pricing</a
+        >
+        <a
+          class="font-semibold text-slate-900 hover:text-violet-600"
+          href="#contact"
+          >Contact</a
+        >
       </nav>
     </header>
 
     <main class="container">
       <section class="hero" aria-labelledby="hero-title">
-        <h1 id="hero-title">Block the noise. Ship more.</h1>
+        <h1 id="hero-title">Brand and web design for ambitious teams</h1>
         <p>
-          FocusOrb helps small teams replace scattered pings with structured focus sessions.
-          Set a daily goal, log your deep work blocks, and share
-          <span>a weekly report your whole team actually reads</span>.
+          We turn early-stage products into launch-ready brands in weeks, not
+          months.
         </p>
-        <a class="cta" href="#waitlist">Start for free</a>
+        <a class="cta" href="#contact">Start a project</a>
       </section>
 
-      <section id="features" class="features" aria-labelledby="features-title">
-        <h2 id="features-title">What FocusOrb does</h2>
-        <article class="feature-card">
-          <h3>Focus session timer</h3>
-          <p>Block distractions and commit to one task at a time.</p>
-        </article>
-        <article class="feature-card">
-          <h3>Shared team dashboard</h3>
-          <p>See everyone's focus score in one place, no meeting needed.</p>
-        </article>
-        <article class="feature-card">
-          <h3>Weekly progress report</h3>
-          <p>Auto-generated every Friday, ready to share with stakeholders.</p>
-        </article>
+      <!-- Selected projects -->
+      <section id="work" class="section" aria-labelledby="work-title">
+        <h2 id="work-title">Selected work</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>Brand identity</h3>
+            <figure>
+              <img
+                src="ceramics-brand-board%20(3).png"
+                alt="Brand board for Kiln and Clay: a terracotta vase logo, five earth-tone colors and a serif type sample"
+              />
+              <figcaption>
+                The brand board delivered to Kiln and Clay after a four-week
+                sprint.
+              </figcaption>
+            </figure>
+            <p>A logo, a palette, and a type system for a ceramics studio.</p>
+            <a href="#contact">Start a similar project</a>
+          </article>
+          <article class="project-card">
+            <h3>Product sites</h3>
+            <p>A launch site and a component library for a budgeting app.</p>
+            <a href="#contact">Start a similar project</a>
+          </article>
+        </div>
       </section>
 
-      <section class="testimonials" aria-labelledby="voices-title">
-        <h2 id="voices-title">What early users say</h2>
+      <section class="section" aria-labelledby="voices-title">
+        <h2 id="voices-title">What clients say</h2>
         <figure class="testimonial">
           <blockquote>
-            <p>Our weekly standups shrank from 45 minutes to 10 once everyone had a shared focus log.</p>
+            <p>
+              Acme reframed our launch site in two weeks. The handoff to
+              engineering was painless.
+            </p>
           </blockquote>
-          <figcaption>Zara, climate marketplace founder</figcaption>
-        </figure>
-        <figure class="testimonial">
-          <blockquote>
-            <p>Investors stopped asking for status decks mid-sprint. The weekly report handled it.</p>
-          </blockquote>
-          <figcaption>Noah, AI ops lead</figcaption>
-        </figure>
-        <figure class="testimonial">
-          <blockquote>
-            <p>Three months in, meeting debt is down 40%. That is the only metric the board cares about.</p>
-          </blockquote>
-          <figcaption>Mei, Head of Ops</figcaption>
+          <figcaption>Maya, product lead at Northline</figcaption>
         </figure>
       </section>
 
-      <section id="pricing" class="pricing" aria-labelledby="pricing-title">
-        <h2 id="pricing-title">Simple pricing</h2>
-        <dl class="pricing-list">
-          <dt>Explorer</dt>
-          <dd>Free forever. Up to 3 team members. Focus session timer.</dd>
-          <dt>Collective</dt>
-          <dd>$12 per seat per month. Unlimited members. Shared dashboard and weekly reports.</dd>
+      <section id="services" class="section" aria-labelledby="services-title">
+        <h2 id="services-title">Our services</h2>
+        <ul class="service-list list-disc">
+          <li>Brand identity</li>
+          <li>Web design</li>
+          <li>Design support for product teams</li>
+        </ul>
+        <h3>How a project runs</h3>
+        <ol class="step-list list-decimal">
+          <li>Discovery call</li>
+          <li>Design sprint</li>
+          <li>Handoff to your developers</li>
+        </ol>
+      </section>
+
+      <section id="pricing" class="section" aria-labelledby="pricing-title">
+        <h2 id="pricing-title">Pricing</h2>
+        <dl class="pricing-dl">
+          <dt>Studio</dt>
+          <dd>A fixed-scope project, from $4k.</dd>
+          <dt>Partner</dt>
+          <dd>A monthly retainer, from $1.2k per month.</dd>
         </dl>
+        <table class="pricing-table">
+          <caption>
+            Compare the two engagements
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Feature</th>
+              <th scope="col">Studio</th>
+              <th scope="col">Partner</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Timeline</th>
+              <td>Four weeks</td>
+              <td>Ongoing</td>
+            </tr>
+            <tr>
+              <th scope="row">Deliverables</th>
+              <td>Logo, palette, type system, marketing site</td>
+              <td>Design support, critiques and reviews</td>
+            </tr>
+            <tr>
+              <th scope="row">Meetings</th>
+              <td>One review per week</td>
+              <td>Two calls per month</td>
+            </tr>
+          </tbody>
+        </table>
       </section>
 
-      <section id="waitlist" class="waitlist" aria-labelledby="waitlist-title">
-        <h2 id="waitlist-title">Join the beta</h2>
-        <p>We are opening early access to 200 teams next week. Reserve your spot before outreach starts.</p>
-        <form class="waitlist-form">
-          <fieldset>
-            <legend>Your details</legend>
-            <p>
-              <label for="fullname">Full name</label>
-              <input id="fullname" name="fullname" type="text" autocomplete="name" required />
-            </p>
-            <p>
-              <label for="email">Work email</label>
-              <input id="email" name="email" type="email" autocomplete="email" required />
-            </p>
-            <p>
-              <label for="role">Your role</label>
-              <select id="role" name="role" required>
-                <option value="">Select a role</option>
-                <option value="founder">Founder</option>
-                <option value="operator">Operator</option>
-                <option value="engineer">Engineer</option>
-                <option value="designer">Designer</option>
-              </select>
-            </p>
-            <p>
-              <label for="team">Tell us about your team (optional)</label>
-              <textarea id="team" name="team" rows="3"></textarea>
-            </p>
-            <p id="beta-info">Beta participants commit to weekly check-ins and honest feedback during the three-month pilot.</p>
-            <p>
-              <label class="consent">
-                <input type="checkbox" name="beta_ack" aria-describedby="beta-info" required />
-                I understand the beta obligations.
-              </label>
-            </p>
+      <section id="contact" class="section" aria-labelledby="contact-title">
+        <h2 id="contact-title">Start a project</h2>
+        <form class="contact-form">
+          <p>
+            <label for="name">Name</label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              required
+            />
+          </p>
+          <p>
+            <label for="email">Work email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              aria-describedby="email-hint"
+              required
+            />
+          </p>
+          <p id="email-hint" class="field-hint">
+            Use your company address, not a personal one.
+          </p>
+          <p>
+            <label for="service">Service type</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service</option>
+              <option value="brand">Brand identity</option>
+              <option value="web">Web design</option>
+              <option value="support">Design support</option>
+            </select>
+          </p>
+          <p>
+            <label for="brief">Project brief</label>
+            <textarea
+              id="brief"
+              name="brief"
+              rows="4"
+              placeholder="Tell us about your project"
+            ></textarea>
+          </p>
+          <fieldset class="contact-method">
+            <legend>Preferred contact method</legend>
+            <label class="radio-label"
+              ><input type="radio" name="contact" value="email" /> Email</label
+            >
+            <label class="radio-label"
+              ><input type="radio" name="contact" value="phone" /> Phone</label
+            >
           </fieldset>
-          <button class="cta" type="submit">Reserve beta seat</button>
+          <p>
+            <button class="cta" type="submit">Send inquiry</button>
+          </p>
         </form>
       </section>
     </main>
 
     <footer class="site-footer">
       <nav class="footer-nav" aria-label="Footer">
-        <a href="#features">Features</a>
-        <a href="#pricing">Pricing</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms of service</a>
       </nav>
-      <p class="copyright"><small>&copy; 2026 FocusOrb</small></p>
+      <address class="site-address">
+        <a href="mailto:hello@acme.studio">hello@acme.studio</a>
+      </address>
+      <p class="copyright"><small>&copy; 2026 Acme Studio</small></p>
     </footer>
   </body>
 </html>

@@ -1,0 +1,286 @@
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #1e1b2e;
+  background-color: #f7f6fb;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 2.5rem;
+  line-height: 1.15;
+  margin-bottom: 0.75rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+main a {
+  color: #7c3aed;
+}
+
+main a:hover {
+  color: #5b21b6;
+}
+
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 3px solid #7c3aed;
+  outline-offset: 2px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.section {
+  margin-bottom: 3rem;
+}
+
+/* Hero and call to action */
+
+.hero {
+  padding: 2.5rem;
+  margin-bottom: 3rem;
+  background-color: #ffffff;
+  border: 1px solid #e4e2ee;
+  border-radius: 12px;
+}
+
+.cta {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: 0;
+  border-radius: 8px;
+  background-color: #7c3aed;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.cta:hover {
+  background-color: #5b21b6;
+  color: #ffffff;
+}
+
+/* Selected work */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  padding: 1.25rem;
+  background-color: #ffffff;
+  border: 1px solid #e4e2ee;
+  border-radius: 12px;
+}
+
+.project-card img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.project-card figure {
+  margin-bottom: 1rem;
+}
+
+figcaption {
+  font-size: 0.875rem;
+  color: #6b6880;
+}
+
+/* Testimonial */
+
+.testimonial {
+  padding: 1.25rem 1.5rem;
+  background-color: #ffffff;
+  border-left: 4px solid #7c3aed;
+  border-radius: 0 8px 8px 0;
+}
+
+.testimonial blockquote p {
+  font-size: 1.125rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Services */
+
+.service-list,
+.step-list {
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+  background-color: #ffffff;
+  border: 1px solid #e4e2ee;
+  border-radius: 12px;
+  list-style-position: inside;
+}
+
+/* Pricing */
+
+.pricing-dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.5rem 1.5rem;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+  background-color: #ffffff;
+  border: 1px solid #e4e2ee;
+  border-radius: 12px;
+}
+
+.pricing-dl dt {
+  font-weight: 700;
+}
+
+.pricing-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+.pricing-table caption {
+  caption-side: top;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+.pricing-table th,
+.pricing-table td {
+  padding: 0.75rem 1rem;
+  border: 1px solid #e4e2ee;
+  text-align: left;
+}
+
+.pricing-table thead th {
+  background-color: #7c3aed;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Contact form */
+
+.contact-form {
+  max-width: 32rem;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border: 1px solid #e4e2ee;
+  border-radius: 12px;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid #cfcce0;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.field-hint {
+  font-size: 0.875rem;
+  color: #6b6880;
+}
+
+.contact-method {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #e4e2ee;
+  border-radius: 8px;
+}
+
+.contact-method legend {
+  padding: 0 0.5rem;
+  font-weight: 700;
+}
+
+.contact-form .radio-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-right: 1.5rem;
+  font-weight: 400;
+}
+
+.contact-form .radio-label input {
+  width: auto;
+}
+
+/* Footer */
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem 2rem;
+  background-color: #ffffff;
+  border-top: 1px solid #e4e2ee;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.footer-nav a {
+  color: #1e1b2e;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.footer-nav a:hover {
+  color: #7c3aed;
+}
+
+.site-address {
+  font-style: normal;
+}
+
+.site-address a {
+  color: #7c3aed;
+  text-decoration: none;
+}
+
+.copyright {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #6b6880;
+}
